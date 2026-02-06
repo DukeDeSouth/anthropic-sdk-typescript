@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.14.4 (2026-02-06)
+
+Full Changelog: [vertex-sdk-v0.14.3...vertex-sdk-v0.14.4](https://github.com/anthropics/anthropic-sdk-typescript/compare/vertex-sdk-v0.14.3...vertex-sdk-v0.14.4)
+
+### Bug Fixes
+
+* **client:** avoid memory leak with abort signals ([6bcd8a5](https://github.com/anthropics/anthropic-sdk-typescript/commit/6bcd8a57d478ac20e1247f51f9d58528ef14fbe8))
+* **client:** avoid memory leak with abort signals ([f0d129a](https://github.com/anthropics/anthropic-sdk-typescript/commit/f0d129a429ad0dc594eb6109c05b642f7f912f05))
+* **client:** avoid memory leak with abort signals ([7412365](https://github.com/anthropics/anthropic-sdk-typescript/commit/7412365d4a7b510e1ce9b4c6ec14f0868aa4d14b))
+* **client:** avoid memory leak with abort signals ([65c3b52](https://github.com/anthropics/anthropic-sdk-typescript/commit/65c3b5244a5b5bdb5f305abd6473bf3c142bdb2f))
+
 ## 0.14.3 (2026-02-05)
 
 Full Changelog: [vertex-sdk-v0.14.2...vertex-sdk-v0.14.3](https://github.com/anthropics/anthropic-sdk-typescript/compare/vertex-sdk-v0.14.2...vertex-sdk-v0.14.3)
